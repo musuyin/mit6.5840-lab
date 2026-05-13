@@ -24,7 +24,7 @@ type ExampleReply struct {
 const (
 	StatusOK   = iota // got a task, process it
 	StatusWait        // no task available yet, retry later
-	StatueDone        // all tasks are done, exit the worker
+	StatusDone        // all tasks are done, exit the worker
 )
 
 const (
